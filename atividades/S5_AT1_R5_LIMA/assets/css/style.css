@@ -1,0 +1,73 @@
+/* Estilo geral da página: fundo azul e texto preto */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0f2fe;
+    color: #111827;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho e rodapé em azul escuro */
+#cabecalho-principal,
+#rodape-principal {
+    background-color: #0f172a;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Área principal centralizada na tela */
+#conteudo-principal {
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* Cada seção em branco com borda azul e espaço entre elas */
+section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #7dd3fc;
+}
+
+/* Títulos em azul médio para facilitar a leitura */
+h2 {
+    color: #0284c7;
+}
+
+h3 {
+    color: #0f172a;
+}
+
+/* Campos do formulário */
+input,
+select,
+textarea {
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    border: 1px solid #94a3b8;
+}
+
+/* Mantém bolinhas e caixinhas de seleção no tamanho normal */
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+/* Botão principal em azul */
+.btn-enviar {
+    background-color: #0284c7;
+    color: #ffffff;
+    padding: 10px 15px;
+    border: none;
+}
+
+/* Botão limpar em preto */
+.btn-limpar {
+    background-color: #111827;
+    color: #ffffff;
+    padding: 10px 15px;
+    border: none;
+}
